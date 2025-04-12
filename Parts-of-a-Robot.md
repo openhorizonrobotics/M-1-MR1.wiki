@@ -1,7 +1,19 @@
-# Parts of a Robot
+# Fundamental Modelling
 
-## Links
+> TODO: Types of Robotic Manipulators in previous page
 
+## Degrees of Freedom
 
+#### Grubler's Formula
 
-## Joints
+### Links
+
+### Special Cases
+
+### Joints
+
+### Types of Joints
+
+> TODO: Add table, Dofs, etc.
+
+## Revisiting Types of Robotic Manipulators
