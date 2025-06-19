@@ -10,6 +10,7 @@
 - 
 
 > TODO: Types of Robotic Manipulators in previous page
+> Just talķ about different manipulators
 
 ## Introduction
 
@@ -39,3 +40,5 @@ Now let's look at a more complex case. Our arm, including the hand, consists of 
 > Identify types of links and joints
 
 ## Revisiting Types of Robotic Manipulators
+
+Looking back at the different types of manipulators we saw in the previous lesson, we can now look at them through the lens of the different terms we've learnt so far.
